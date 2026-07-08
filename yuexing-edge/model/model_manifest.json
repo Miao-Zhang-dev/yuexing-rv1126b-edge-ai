@@ -1,0 +1,50 @@
+{
+  "model_name": "env_anomaly",
+  "target_platform": "rv1126b",
+  "feature_dim": 84,
+  "window_size": 10,
+  "sensors": [
+    "temperature",
+    "humidity",
+    "light"
+  ],
+  "feature_input": "84-dim temporal environment feature",
+  "model_type": "MLPClassifier",
+  "hidden_layers": [
+    64,
+    32,
+    16
+  ],
+  "activation": "relu",
+  "output": "risk score, 0 means normal, 1 means abnormal",
+  "files": {
+    "onnx": "env_anomaly.onnx",
+    "rknn": "env_anomaly.rknn",
+    "cpu_weights": "mlp_weights.bin",
+    "scaler_mean": "scaler_mean.txt",
+    "scaler_scale": "scaler_scale.txt"
+  },
+  "dataset": {
+    "train_count": 3459,
+    "test_count": 865
+  },
+  "metrics": {
+    "accuracy": 0.9815028901734104,
+    "precision": 0.9735973597359736,
+    "recall": 0.9735973597359736,
+    "f1": 0.9735973597359736,
+    "confusion_matrix": [
+      [
+        554,
+        8
+      ],
+      [
+        8,
+        295
+      ]
+    ],
+    "risk_score_min": 2.1982783499877208e-14,
+    "risk_score_max": 1.0,
+    "risk_score_mean": 0.35117900371551514
+  }
+}

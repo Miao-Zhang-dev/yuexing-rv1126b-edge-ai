@@ -1,0 +1,55 @@
+# Build output
+*.o
+*.so
+*.a
+*.exe
+*.out
+
+# Board executable files
+yuexing-edge/yuexing-edge
+yuexing-edge/test_*
+yuexing-edge/*.bin
+
+# Database and runtime files
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Training intermediate files
+*.npz
+check*_*.onnx
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+cache/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Local documents and media
+*.mp4
+*.avi
+*.mov
+*.docx
+*.pdf

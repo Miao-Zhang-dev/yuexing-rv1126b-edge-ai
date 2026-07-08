@@ -1,0 +1,45 @@
+{
+  "database": "/home/elf/yuexing_model/data/env.db",
+  "selected_table": "env_data",
+  "selected_columns": {
+    "table": "env_data",
+    "temperature": "temperature",
+    "humidity": "humidity",
+    "light": "lux",
+    "time": "timestamp"
+  },
+  "raw_rows": 2820,
+  "window_size": 10,
+  "feature_dim": 84,
+  "feature_schema": {
+    "window_size": 10,
+    "num_sensors": 3,
+    "sensor_names": [
+      "temperature",
+      "humidity",
+      "light"
+    ],
+    "feature_dim": 84,
+    "feature_layout": {
+      "raw_values": 30,
+      "diff_values": 27,
+      "statistics": 18,
+      "slopes": 9
+    }
+  },
+  "normal_samples": 2811,
+  "anomaly_samples": 1513,
+  "total_samples": 4324,
+  "normal_ratio": 0.6500925069380203,
+  "anomaly_ratio": 0.34990749306197966,
+  "anomaly_scenarios": {
+    "temperature_rise": 226,
+    "temperature_drop": 205,
+    "light_drop": 204,
+    "light_spike": 219,
+    "humidity_drop": 240,
+    "humidity_rise": 220,
+    "multi_sensor_drift": 199
+  },
+  "output": "/home/elf/yuexing_model/data/dataset.npz"
+}

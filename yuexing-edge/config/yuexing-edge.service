@@ -1,0 +1,15 @@
+[Unit]
+Description=YueXing Edge AI Monitor
+After=network.target mosquitto.service
+Wants=mosquitto.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/elf/yuexing-edge
+ExecStart=/home/elf/yuexing-edge/yuexing-edge
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
